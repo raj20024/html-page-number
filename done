@@ -1,0 +1,847 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DEBIT NOTE	</title>
+    <style>
+	 page[size="A4"] {
+			width: 7.5in;
+			height: 10.5in;
+			position: relative;
+			display: block;
+			margin: 0px auto;
+			
+			padding:0;
+			padding-bottom:1in;
+			
+		}
+        @page {
+            page[size="A4"] {
+			width: 7.5in;
+			height: 10.5in;
+			position: relative;
+			display: block;
+			margin: 0px auto;
+			
+			padding:0;
+			padding-bottom:1in;
+			
+			
+		}
+        }
+
+        @page {
+            @bottom-center {
+                content: "Page " counter(page);
+                font-family: Arial, sans-serif;
+                font-size: 12px;
+				padding-bottom: 30px;
+                color: #333;
+            }
+        }
+
+       
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Optional: Hide footer in non-print view */
+        @media screen {
+            .footer {
+                display: none;
+            }
+        }
+
+       
+        @media print {
+            body {
+                padding-bottom: 50px; /* Adjust based on footer height */
+				-webkit-print-color-adjust: exact;
+            }
+        }
+    </style>
+</head>
+<body>
+<page size="A4">
+    <table style="width:100%;">
+<thead>
+    <tr>
+      <td colspan="3">
+        <table width="100%" border="0" cellpadding="0" cellspacing="0">
+          <tr>
+            <td width="33.5%" align="left"></td>
+            <td width="33.5%" align="center" valign="bottom" style="padding-top:15px;">
+              <strong style="font-size:14px;color:#000000;">DEBIT NOTE</strong>
+            </td>
+            <td width="33%" align="right">&nbsp;</td>
+          </tr>
+          <tr>
+            <td colspan="3" style="height:5px; border-top:1px solid #181C14; border-bottom:1px solid #181C14; background:#fff;"></td>
+          </tr>
+          <tr>
+            <td colspan="3">
+              <table width="100%">
+                <tr>
+                  <td width="50%">
+                    <img src="login/vertical-logo.png" style="width:180px;">
+                    <br>
+                    <span style="font-size: 12px;"><b>GSTIN/UIN:</b> 07AAMFJ9163F1Z1</span>
+                  </td>
+                  <td width="50%" align="right">
+                    <h4 style="margin:0; line-height:1.5;">Jagdish And Sons INDIA LLP</h4>
+                    <p style="font-size:12px; margin:0; line-height:1.3;">
+                      987, Gali Bhojpura Rd, Maliwara,<br>
+                      Chandni Chowk, Delhi, 110006 <br>
+                      <strong>MOB:</strong> +91 99588 90004 <br>
+                      <strong>Email:</strong> jagdishandsonsindiallp@gmail.com
+                    </p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="3"><hr style="margin:0;height:2px;border-width:0;background:#181C14;"></td>
+          </tr>
+        </table>
+		
+      </td>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>
+        <!--*** CONTENT GOES HERE ***-->
+        <div class="page-old">
+ <table width="100%"><tr>
+    <td><table width="100%" border="0" cellspacing="0" cellpadding="0" style="font-size:12px; ">
+  								<tr>
+  										<td width="33.5%" valign="top" style="padding:5px;    padding-top: 0px;"  > <table width="100%" border="0" cellpadding="0" cellspacing="0" style="color: #000000;font-size:12px;    text-transform: uppercase;">
+  												<tr>
+<td colspan="3" valign="top" style="font-size: 12px;line-height: 1.5;text-transform: uppercase;"><strong>Billing Address
+                                                  </strong></td>
+										  </tr>
+  												<tr>
+  														<td colspan="3" valign="top"><b>SURAT=MAHOTSAV CREATION PVT. LTD.</b></td>
+ </tr>
+  												<tr>
+  														<td colspan="3" valign="top">U/g - sakaar textile market, beside jash textile market , ring road , 
+  														  <br>Surat - 395002<br>Gujarat													    </td>
+ </tr>
+  												
+												<tr>
+  														<td width="28%" valign="top"><strong>Contact No</strong></td>
+  <td width="3%" align="center" valign="top">:</td>														<td width="70%" valign="top">2612346704</td>
+  														
+  												</tr>
+												<tr>
+  														<td width="35%" valign="top"><strong>GST</strong></td>
+  <td width="3%" align="center" valign="top">:</td>														<td width="62%" valign="top">24AAECM2394Q1ZY</td>
+  														
+  												</tr>
+  												<tr>
+  														<td valign="top"><strong>State</strong></td>
+<td align="center" valign="top">:</td>  														<td valign="top">Gujarat</td>
+  														
+  												</tr>
+  												<tr>
+  														<td valign="top">&nbsp;</td>
+  														<td align="center" valign="top">&nbsp;</td>
+  														<td valign="top">&nbsp;</td>
+  												</tr>
+								  </table></td>
+  									<td width="33.5%" valign="top" style="padding:5px;border-right: 1px solid #e4e4e4;border-left: 1px solid #e4e4e4;" ><table width="100%" border="0" cellpadding="0" cellspacing="0" style="color: #000000;font-size:12px;    text-transform: uppercase;">
+  										  <tr>
+  										    <td colspan="3" valign="top" style="    font-size: 12px;
+    line-height: 1.5;    text-transform: uppercase;"><strong>Shipping Address
+ </strong></td>
+									      </tr>
+  										  <tr>
+  										    <td colspan="3" valign="top"><b>SURAT=MAHOTSAV CREATION PVT. LTD.</b></td>
+									      </tr>
+  										  <tr>
+  										    <td colspan="3" valign="top">U/g - sakaar textile market, beside jash textile market , ring road , 
+  										      <br>Surat - 395002<br>Gujarat </td>
+									      </tr>
+										   <tr>
+  										    <td width="35%" valign="top"><strong>Contact No</strong></td>
+  										    <td width="3%" align="center" valign="top">:</td>
+  										    <td width="62%" valign="top">2612346704</td>
+									      </tr>
+  										  <tr>
+  										    <td width="19%" valign="top"><strong>GST</strong></td>
+  										    <td width="3%" align="center" valign="top">:</td>
+  										    <td width="78%" valign="top">24AAECM2394Q1ZY</td>
+									      </tr>
+  										  <tr>
+  										    <td valign="top"><strong>State</strong></td>
+  										    <td align="center" valign="top">:</td>
+  										    <td valign="top">Gujarat</td>
+									      </tr>
+  										  <tr>
+  										    <td valign="top">&nbsp;</td>
+  										    <td align="center" valign="top">&nbsp;</td>
+  										    <td valign="top">&nbsp;</td>
+									      </tr>
+									    </table></td>	
+								  <td width="33.5%" valign="top" align="right" style="padding:5px;" ><table width="100%" border="0" cellpadding="0" cellspacing="0" style="color: #0000000;line-height: 1.3;font-size:12px;    text-transform: uppercase;">
+  										  <tr>
+  										    <td width="36%" valign="top"><strong>DEBIT NOTE</strong></td>
+  										    <td width="3%" align="center" valign="top">:</td>
+  										    <td width="61%" valign="top">JSIDR/0251/25-26</td>
+									      </tr>
+  										  <tr>
+  										    <td valign="top"><strong> DATE </strong></td>
+  										    <td align="center" valign="top">:</td>
+  										    <td valign="top">25/08/2025</td>
+									      </tr>
+  										  
+  										  <tr>
+  										    <td valign="top"><strong>STATE</strong></td>
+  										    <td align="center" valign="top">:</td>
+  										    <td valign="top">Gujarat</td>
+									      </tr>
+  										  <tr>
+  										    <td valign="top"><strong>STATE CODE</strong></td>
+  										    <td align="center" valign="top">:</td>
+  										    <td valign="top">24</td>
+									      </tr>
+  										  <tr>
+  										    <td valign="top"><strong>Transport</strong></td>
+  										    <td align="center" valign="top">:</td>
+  										    <td valign="top">SHIV SHAKTI ROADLINES (NEW)</td>
+									      </tr><tr>
+  										    <td valign="top"><strong>LR No</strong></td>
+  										    <td align="center" valign="top">:</td>
+  										    <td valign="top">69278</td>
+									      </tr>
+										  <tr>
+  										    <td valign="top"><strong>LR Date</strong></td>
+  										    <td align="center" valign="top">:</td>
+  										    <td valign="top">26/08/2025</td>
+									      </tr>
+										   <tr>
+  										    <td valign="top"><strong>E-Way Bill No</strong></td>
+  										    <td align="center" valign="top">:</td>
+  										    <td valign="top">701556009193</td>
+									      </tr>
+										  <tr>
+  										    <td valign="top"><strong>E-Way Bill Date</strong></td>
+  										    <td align="center" valign="top">:</td>
+  										    <td valign="top">26/08/2025 12:40:00 PM</td>
+									      </tr></table></td>
+        </tr>
+  						</table></td>
+  </tr></table><table width="100%"><tr>
+    <td style="height:270px;" valign="top"><table width="100%" border="0" align="center" cellpadding="0" cellspacing="0" class="statement-table" style="border:0.5px solid #e4e4e4;font-size:12px;text-transform: uppercase;">
+	<thead>
+<tr>
+<td width="5%" bgcolor="#e4e4e4" style="padding:4px 6px;color:#000;"><strong>Sr.</strong></td>
+<td width="37%" bgcolor="#e4e4e4" style="padding:4px 6px;color:#000;"><strong>Item</strong></td>
+<td width="8%" bgcolor="#e4e4e4" style="padding:4px 6px;color:#000;"><strong>Barcode</strong></td>
+<td width="8%" bgcolor="#e4e4e4" style="padding:4px 6px;color:#000;"><strong>HSN</strong></td>
+<td width="10%" bgcolor="#e4e4e4" style="padding:4px 6px;color:#000;"><strong>Bill No</strong></td>
+<td width="6%" bgcolor="#e4e4e4" style="padding:4px 6px;color:#000;"><strong>Bill Date</strong></td>
+<td width="6%" bgcolor="#e4e4e4" style="padding:4px 6px;color:#000;" align="center"><strong> Qty</strong></td>
+<td width="7%" bgcolor="#e4e4e4" style="padding:4px 6px;color:#000;" align="right"><strong>Rate</strong></td>
+<td width="7%" bgcolor="#e4e4e4" style="padding:4px 6px;color:#000;" align="right"><strong>Dis(%)</strong></td>
+<td width="10%" align="right" bgcolor="#e4e4e4" style="padding:4px 6px;white-space: nowrap;color:#000;"><strong> Amount</strong></td>
+
+</tr></thead><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">44100/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI97704</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540752<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2192</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">9/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">3</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2010.80</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">6032.40</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">44110/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI97713</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540752<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2192</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">09/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">3</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2054.80</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">6164.40</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">3</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">44113/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI97716</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540752<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2192</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">09/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2019.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">4039.20</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">4</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">25319/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI96891</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2192</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">09/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2811.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">2811.60</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">5</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">25308/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI96880</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2192</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">09/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">3515.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">3515.60</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">6</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">25317/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI96889</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2193</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">09/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">3</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">3198.80</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">9596.40</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">7</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">25311/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI96883</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2192</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">09/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2864.40</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">5728.80</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">8</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">24607/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI93148</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2192</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">0907/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">3</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2926.00</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">8778.00</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">9</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">25203/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI96316</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2192</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">09/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">3762.00</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">7524.00</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">10</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">25206/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI96319</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2044</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">02/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">3454.00</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">3454.00</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">11</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">25513/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI97842</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2044</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">02/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2776.40</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">5552.80</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">12</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">25512/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI97841</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2044</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">02/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2776.40</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">5552.80</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">13</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">25510/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI97839</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2044</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">02/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">3</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2776.40</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">8329.20</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">14</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">23808/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI87750</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2044</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">02/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2486.00</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">4972.00</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">15</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">24804/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI94774</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">24401</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">02/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">3515.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">7031.20</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">16</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">24108/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI89342</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2044</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">02/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2380.40</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">2380.40</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">17</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">24909/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI94276</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2044</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">02/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">3674.00</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">7348.00</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">18</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">23806/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI87748</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2044</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">02/07/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">3</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">3278.00</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">9834.00</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">19</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">23815/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI87757</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540752<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2974</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">06/08/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">7</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">3251.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right"></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">22761.20</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">20</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">44107/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI97711</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540752<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2974</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">06/08/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2002.00</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">2002.00</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">21</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">44005/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI96430</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2974</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">06/08/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">4</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">1755.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">7022.40</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">22</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">44106/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI97710</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540752<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2974</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">06/08/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2098.80</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">4197.60</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">23</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">44109/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI97712</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540752<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2974</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">06/08/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">1632.40</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">3264.80</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">24</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">44114/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI97717</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540752<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">1931.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">1931.60</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">25</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">44017/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI96711</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">1755.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">1755.60</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">26</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">43708/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI90348</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">5</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">1394.80</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">6974.00</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">27</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">43718/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI90358</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">3</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">1544.00</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">4632.00</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">28</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">43712/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI90352</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">4</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">1685.20</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">6740.80</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">29</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">43710/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI90350</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">2</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">1271.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">2543.20</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">30</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">23402/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI85381</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2723.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">2723.60</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">31</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">23307/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI83256</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">4</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">3058.00</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">12232.00</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">32</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">43708/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI90348</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">1394.80</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">1394.80</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">33</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">43712/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI90352</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">1685.20</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">1685.20</td>
+</tr><tr>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;">34</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;display: flex;
+    align-items: center;"><span style="font-size:11px;font-weight:bold;white-space: nowrap;">23402/5027</span></td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">JSI85381</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">540754<span style="padding: 2px;font-size: 10px;margin-left: 4px;border-radius: 2px;color: #e96e6e;">@5%</span></td>
+
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;white-space:nowrap" align="center">2013</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">30/06/2025</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="center">1</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">2723.60</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:1px solid #e4e4e4;" align="right">0</td>
+<td style="padding:4px 6px;border-bottom:1px solid #e4e4e4;border-right:0px solid #ccc;" align="right">2723.60</td>
+</tr>
+<tr style="background:#e4e4e4;color:#000;"><td colspan="6" align="center" style="padding:4px 6px;"><strong>Total</strong></td><td style="padding:4px 6px;" align="center">
+<strong>78</strong></td><td>&nbsp;</td><td style="padding:4px 6px;" align="right"><strong>&nbsp;</strong></td><td align="right" style="padding:4px 6px;" align="right"><strong>193229.20</strong></td></tr>
+</table></td>
+  </tr>
+  <tr>
+    <td height="5"></td>
+  </tr>
+  <tr>
+    <td><table width="100%" border="0" cellpadding="0" cellspacing="0" style=" ">
+  		<tr>
+  				<td align="center" valign="middle" style=" " width="66%"><table width="100%" border="0" cellpadding="0" class="hsn-total" cellspacing="0" style="border:1px solid #e4e4e4;font-size:12px;">
+  										<tr>
+  												<td align="center" style="padding:3px 5px; background:#e4e4e4;color:#000;text-transform: uppercase;"><strong>HSNSAC</strong></td>
+  												<td align="center" style="padding:0px 5px;background:#e4e4e4;color:#000;"><strong>Pcs</strong></td>
+  												<td align="right" style="padding:0px 5px;background:#e4e4e4;color:#000;"><strong>Taxable Value</strong></td>
+  												<td align="right" style="padding:0px 5px;background:#e4e4e4;color:#000;"><strong>CGST Amt</strong></td>
+  												<td align="right" style="padding:0px 5px;background:#e4e4e4;color:#000;"><strong>SGST Amt</strong></td>
+  												<td align="right" style="padding:0px 5px;background:#e4e4e4;color:#000;"><strong>IGST Amt</strong></td>
+  </tr><tr>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="center">540754</td>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="center">57</td>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="right">142836.00</td>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="right">0.00</td>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="right">0.00</td>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="right">7141.80</td>
+</tr><tr>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="center">540752</td>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="center">21</td>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="right">50393.20</td>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="right">0.00</td>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="right">0.00</td>
+<td style="padding:0px 5px; border-bottom:1px solid #dddddd;" align="right">2519.66</td>
+</tr><tr>
+<td align="center" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="center" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+</tr><tr>
+<td align="center" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="center" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+</tr><tr>
+<td align="center" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="center" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+</tr><tr>
+<td align="center" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="center" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+</tr><tr>
+<td align="center" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="center" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4; ">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+<td align="right" style="padding:0px 4px;border-bottom:1px solid #e4e4e4;">&nbsp;</td>
+</tr><tr style="background:#e4e4e4;color:#000;">
+<td align="center" style="padding:3px 5px; "><strong>Total</strong></td>
+<td align="center" style="padding:0px 5px; "><strong>78</strong></td>
+<td align="right" style="padding:0px 5px; "><strong>193229.2</strong></td>
+<td align="right" style="padding:0px 5px; "><strong>0</strong></td>
+<td align="right" style="padding:0px 5px; "><strong>0</strong></td>
+<td align="right" style="padding:0px 5px; "><strong>9661.46</strong></td>
+</tr>
+</table></td>
+  				<td align="right" valign="top" style="padding: 8px;    background: #e4e4e4;color:#000;"><table width="100%" border="0" cellspacing="0" cellpadding="0" style="color:#000;font-size:14px;    text-transform: uppercase;" class="Subtotal">
+				<tr>
+                  <td width="181">Subtotal: </td>
+                  <td width="117" align="right">193229.20</td>
+              </tr><tr>
+                  <td>IGST (+): </td>
+                  <td align="right">9661.46</td>
+              </tr><tr>
+                  <td>Round off: </td>
+                  <td align="right">0.34</td>
+              </tr><tr>
+  								<td style="border-top:1px solid #e4e4e4;"><strong>Grand Total</strong></td>
+  								<td align="right" style="border-top:1px solid #e4e4e4;"><strong>202891.00</strong></td>
+  						</tr>
+  						 
+  				</table></td>
+  		</tr>
+  </table></td>
+  </tr>
+  <tr>
+    <td style="height:10px;"></td>
+  </tr>
+  
+
+  <tr>
+    <td   style="padding-bottom:10px;" > <table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="75%" valign="top"  ><table width="100%" border="0" cellspacing="0" cellpadding="0" style="    line-height: 1.5;">
+<tr>
+    <td style="height:1px;position:relative;"><div style=" top: 0px;right: 0px;
+    font-size: 12px;text-transform: uppercase;"><b>Amount in words :- </b> Two Lakh Two Thousand Eight Hundred and Ninety-One only</div></td>
+  </tr><tr>
+    <td style="font-size: 12px;text-transform: uppercase;"><b>Remark:-</b>OK BY SONU</td>
+  </tr>
+   <tr>
+    <td style="padding-top:20px;"><b>Checked By</b></td>
+  </tr>
+</table>
+</td>
+    <td width="25%" style="    font-size: 14px;    text-align: right;white-space: nowrap;"><b>For Jagdish And Sons INDIA LLP</b><br><br><br><br><br>Authorised Signature
+
+</td>
+  </tr>
+</table></td>
+  </tr>
+</table>
+</div>
+        
+      </td>
+    </tr>
+	<tr>
+      <td style="text-align: right;    border-top: 1px solid #000000;">
+	  <table style="width: 100%;font-size: 12px;font-weight: 500;">
+	  <tr>
+	  <td style="    width: 30%;">  </td>
+	   <td align="center">Subject to Delhi Jurisdiction</td>
+	    <td align="right">This is a Computer Generated Invoice</td>
+	  </tr>
+	  </table>
+     
+      </td>
+    </tr>
+	<tr><td style="text-align: right;    border-top: 1px solid;    font-weight: bold;
+    font-style: italic;">Innovated by <a href="https://www.gobuzy.com/">www.gobuzy.com</a> </td></tr>
+  </tbody>
+
+
+
+</table>
+   </page>
+</body>
+</html>
